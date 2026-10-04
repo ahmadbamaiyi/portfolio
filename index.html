@@ -8,34 +8,26 @@
     <meta name="keywords" content="Business Website Developer Nigeria, SaaS App Developer Taraba, Custom Web Application Jalingo, Ahmad Usman Bamaiyi, Freelance Full Stack Developer, Enterprise Web Solutions">
     <meta name="description" content="Ahmad Usman Bamaiyi - Elite Full Stack Developer specializing in enterprise-grade business websites and scalable SaaS platforms. Custom-coded solutions for businesses ready to dominate their market.">
     <meta name="msvalidate.01" content="D1DEA5C2D7E924CBC2B282AA5B5D1E08" />
-    
+
     <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:title" content="Ahmad Usman Bamaiyi | Elite Business Web Developer">
     <meta property="og:description" content="Custom business websites and SaaS applications built for performance and conversion.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="img/ahmad1.webp">
-    
+
     <title>Ahmad Usman Bamaiyi | Enterprise Web Solutions & SaaS Development</title>
-    
+
     <!-- Favicon -->
     <link rel="icon" type="image/jpeg" href="Ahmad-Coder-Logo.png">
-    
+
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- AOS Animation Library -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
-    <!-- EmailJS -->
-    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-    <script>
-      (function() {
-          emailjs.init('PWOhuf7YIZwcuyyNE');
-      })();
-    </script>
 
     <style>
         /**********************************************
@@ -43,7 +35,7 @@
          * AUTHOR: AHMAD USMAN BAMAIYI
          * VERSION: 3.2 - ENTERPRISE EDITION
          **********************************************/
-        
+
         :root {
             --primary: #24beff;
             --primary-dark: #0a9ed6;
@@ -1067,20 +1059,6 @@
             gap: 1rem;
         }
 
-        .author-avatar {
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            overflow: hidden;
-            border: 2px solid var(--primary);
-        }
-
-        .author-avatar img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
         .author-info h4 {
             font-weight: 600;
             margin-bottom: 0.25rem;
@@ -1258,6 +1236,51 @@
         }
 
         /**********************************************
+         * FLOATING WHATSAPP BUTTON
+         **********************************************/
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            z-index: 99999;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            transition: all var(--transition-base);
+            text-decoration: none;
+            animation: whatsappPulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.6);
+            color: #fff;
+        }
+
+        @keyframes whatsappPulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 55px;
+                height: 55px;
+                font-size: 1.8rem;
+            }
+        }
+
+        /**********************************************
          * ANIMATIONS
          **********************************************/
         @keyframes fadeInUp {
@@ -1384,7 +1407,7 @@
             <div class="logo">
                 <span>AHMAD</span><span style="color: #d31010">BAMAIYI</span>
             </div>
-            
+
             <nav class="nav-menu">
                 <a href="#home" class="nav-link active">Home</a>
                 <a href="#about" class="nav-link">About</a>
@@ -1393,18 +1416,18 @@
                 <a href="#testimonials" class="nav-link">Testimonials</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </nav>
-            
+
             <a href="https://wa.me/2349065293293?text=Hi%20Ahmad,%20I%20visited%20your%20website%20and%20I%E2%80%99m%20interested%20in%20working%20with%20you%20on%20a%20web%20application/project.%20I%E2%80%99d%20love%20to%20discuss%20the%20requirements%20and%20see%20how%20we%20can%20collaborate." target="_blank" class="nav-cta">
                 <i class="fas fa-paper-plane"></i> Hire Me
             </a>
-            
-            
-            
+
+
+
             <button class="mobile-toggle" id="mobileToggle">
                 <span></span><span></span><span></span>
             </button>
         </div>
-        
+
         <!-- Mobile Menu -->
         <div class="mobile-menu" id="mobileMenu">
             <a href="#home" class="mobile-link">Home</a>
@@ -1425,7 +1448,7 @@
             <div class="hero-gradient"></div>
             <div class="hero-particles" id="particles"></div>
         </div>
-        
+
         <div class="hero-content">
             <div class="hero-text">
                 <div class="hero-badge" data-aos="fade-up">
@@ -1463,7 +1486,7 @@
                     </a>
                 </div>
             </div>
-            
+
             <div class="hero-visual" data-aos="fade-left" data-aos-delay="300">
                 <div class="hero-image-wrapper">
                     <div class="hero-glow"></div>
@@ -1471,7 +1494,7 @@
                 </div>
             </div>
         </div>
-        
+
         <div class="tech-stack" data-aos="fade-up" data-aos-delay="500">
             <div class="tech-icon"><i class="fab fa-react"></i></div>
             <div class="tech-icon"><i class="fab fa-vuejs"></i></div>
@@ -1489,7 +1512,7 @@
                 <div class="section-subtitle">About Me</div>
                 <h2 class="section-title">Crafting <span class="highlight">Digital Excellence</span></h2>
             </div>
-            
+
             <div class="about-grid">
                 <div class="about-image-wrapper" data-aos="fade-right">
                     <img src="img/ahmad2.webp" alt="Ahmad Usman Bamaiyi" class="about-image">
@@ -1498,7 +1521,7 @@
                         <div class="text">Years of<br>Excellence</div>
                     </div>
                 </div>
-                
+
                 <div class="about-content" data-aos="fade-left">
                     <p>
                         <strong>Ahmad Usman Bamaiyi</strong> — a results-driven Full Stack Developer with a passion for building 
@@ -1514,7 +1537,7 @@
                         Whether you need a high-converting business website, a complex SaaS platform, or ongoing 
                         technical consultation — I bring the expertise and dedication to make your vision a reality.
                     </p>
-                    
+
                     <div class="skill-tags">
                         <span class="skill-tag">React.js</span>
                         <span class="skill-tag">Vue.js</span>
@@ -1541,7 +1564,7 @@
                 <div class="section-subtitle">What I Offer</div>
                 <h2 class="section-title"><span class="highlight">Enterprise</span> Services</h2>
             </div>
-            
+
             <div class="services-grid">
                 <div class="service-card" data-aos="fade-up" data-aos-delay="0">
                     <div class="service-icon">
@@ -1558,7 +1581,7 @@
                         <li><i class="fas fa-check-circle"></i> Lead Generation Forms</li>
                     </ul>
                 </div>
-                
+
                 <div class="service-card" data-aos="fade-up" data-aos-delay="100">
                     <div class="service-icon">
                         <i class="fas fa-cloud"></i>
@@ -1574,7 +1597,7 @@
                         <li><i class="fas fa-check-circle"></i> Admin Dashboards</li>
                     </ul>
                 </div>
-                
+
                 <div class="service-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="service-icon">
                         <i class="fas fa-chart-line"></i>
@@ -1601,7 +1624,7 @@
                 <div class="section-subtitle">Portfolio</div>
                 <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
             </div>
-            
+
             <!-- Main Category Filter -->
             <div class="projects-filter" data-aos="fade-up">
                 <div class="filter-group">
@@ -1612,7 +1635,7 @@
                     <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
                 </div>
             </div>
-            
+
             <!-- Subcategory Filter -->
             <div class="subcategory-filter" data-aos="fade-up" data-aos-delay="100" id="subcategoryFilter">
                 <button class="subcategory-btn active" data-subcategory="all">All Types</button>
@@ -1622,7 +1645,7 @@
                 <button class="subcategory-btn" data-subcategory="dashboard">Dashboard</button>
                 <button class="subcategory-btn" data-subcategory="booking">Booking System</button>
             </div>
-            
+
             <div class="projects-grid">
                 <!-- Project 1: Web Analyza -->
                 <div class="project-card" data-aos="fade-up" data-category="saas" data-subcategory="saas, dashboard, tool">
@@ -1648,7 +1671,7 @@
                         </a>
                     </div>
                 </div>
-                
+
                 <!-- Project 2: Chikas Fast Food -->
                 <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-category="business" data-subcategory="portfolio,booking">
                     <div class="project-image">
@@ -1674,7 +1697,7 @@
                         </a>
                     </div>
                 </div>
-                
+
                 <!-- Project 3: Gift Glow Stitches -->
                 <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-category="business" data-subcategory="business">
                     <div class="project-image">
@@ -1711,7 +1734,7 @@
                 <div class="section-subtitle">Client Feedback</div>
                 <h2 class="section-title">What <span class="highlight">Clients</span> Say</h2>
             </div>
-            
+
             <div class="testimonials-grid">
                 <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
                     <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
@@ -1719,41 +1742,32 @@
                         Ahmad developed a custom business website for my consultancy. The site is fast, looks incredibly professional, and has significantly improved my lead quality. He's a true professional.
                     </p>
                     <div class="testimonial-author">
-                        <div class="author-avatar">
-                            <img src="img/testimonial3.jpeg" alt="Rejoice Bala">
-                        </div>
                         <div class="author-info">
                             <h4>Rejoice Bala</h4>
                             <p>CEO, Bala Consulting</p>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
                     <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
                     <p class="testimonial-content">
                         We needed a complex internal tool to manage our logistics. Ahmad built a custom SaaS dashboard that streamlined our entire workflow. His code is clean and the solution is rock-solid.
                     </p>
                     <div class="testimonial-author">
-                        <div class="author-avatar">
-                            <img src="img/testimonial1.jpeg" alt="Godwin Daniel">
-                        </div>
                         <div class="author-info">
                             <h4>Godwin Daniel</h4>
                             <p>Operations Director, LogiTech</p>
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
                     <p class="testimonial-content">
                         I highly recommend Ahmad for any serious business web project. He transformed my outdated site into a modern, SEO-optimized platform that actually converts visitors into paying clients.
                     </p>
                     <div class="testimonial-author">
-                        <div class="author-avatar">
-                            <img src="img/testimonial2.jpeg" alt="Sanusi Adamu">
-                        </div>
                         <div class="author-info">
                             <h4>Sanusi Adamu</h4>
                             <p>Founder, Adamu Enterprises</p>
@@ -1771,7 +1785,7 @@
                 <div class="section-subtitle">Get In Touch</div>
                 <h2 class="section-title">Let's <span class="highlight">Build</span> Something Great</h2>
             </div>
-            
+
             <div class="contact-grid">
                 <div class="contact-info" data-aos="fade-right">
                     <h3>Ready to transform your business?</h3>
@@ -1779,7 +1793,7 @@
                         Whether you need a custom website, a SaaS platform, or technical consultation — 
                         I'm here to help. Let's discuss your project and create something exceptional.
                     </p>
-                    
+
                     <div class="contact-methods">
                         <div class="contact-method">
                             <div class="method-icon">
@@ -1790,7 +1804,7 @@
                                 <p>Taraba, Nigeria (Available Worldwide)</p>
                             </div>
                         </div>
-                        
+
                         <div class="contact-method">
                             <div class="method-icon">
                                 <i class="fas fa-phone-alt"></i>
@@ -1800,7 +1814,7 @@
                                 <p>+234 906 529 3293</p>
                             </div>
                         </div>
-                        
+
                         <div class="contact-method">
                             <div class="method-icon">
                                 <i class="fas fa-envelope"></i>
@@ -1810,7 +1824,7 @@
                                 <p>ahmadwebman@gmail.com</p>
                             </div>
                         </div>
-                        
+
                         <div class="contact-method">
                             <div class="method-icon">
                                 <i class="fas fa-clock"></i>
@@ -1822,19 +1836,14 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <div class="contact-form" data-aos="fade-left">
                     <form id="contactForm">
                         <div class="form-group">
                             <label for="name">Full Name</label>
                             <input type="text" id="name" name="fullname" class="form-control" placeholder="John Doe" required>
                         </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" required>
-                        </div>
-                        
+
                         <div class="form-group">
                             <label for="projectType">Project Type</label>
                             <select id="projectType" name="projectType" class="form-control">
@@ -1845,20 +1854,25 @@
                                 <option value="other">Other</option>
                             </select>
                         </div>
-                        
+
                         <div class="form-group">
                             <label for="message">Project Details</label>
                             <textarea id="message" name="message" class="form-control" placeholder="Tell me about your project, goals, and timeline..." required></textarea>
                         </div>
-                        
+
                         <button type="submit" class="btn btn-primary" style="width: 100%;">
-                            <i class="fas fa-paper-plane"></i> Send Message
+                            <i class="fab fa-whatsapp"></i> Send via WhatsApp
                         </button>
                     </form>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/2349065293293?text=Hi%20Ahmad,%20I%20came%20across%20your%20website%20and%20I%E2%80%99d%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
 
     <!-- Footer -->
     <footer class="footer">
@@ -1874,10 +1888,10 @@
                         <a href="https://github.com/ahmadbamaiyi" class="social-link"><i class="fab fa-github"></i></a>
                         <a href="https://www.linkedin.com/in/ahmad-usman-14a44436a" class="social-link"><i class="fab fa-linkedin-in"></i></a>
                         <a href="https://x.com/ahmadbamaiyi01" class="social-link"><i class="fab fa-twitter"></i></a>
-                        <a href="gttps://wa.me/2349065293293" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://wa.me/2349065293293" class="social-link"><i class="fab fa-whatsapp"></i></a>
                     </div>
                 </div>
-                
+
                 <div class="footer-links">
                     <h4>Quick Links</h4>
                     <ul>
@@ -1888,7 +1902,7 @@
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-links">
                     <h4>Services</h4>
                     <ul>
@@ -1899,7 +1913,7 @@
                         <li><a href="#">Technical Support</a></li>
                     </ul>
                 </div>
-                
+
                 <div class="footer-links">
                     <h4>Resources</h4>
                     <ul>
@@ -1911,7 +1925,7 @@
                     </ul>
                 </div>
             </div>
-            
+
             <div class="footer-bottom">
                 <p>&copy; 2026 Ahmad Usman Bamaiyi. All rights reserved. | Designed & Developed with <i class="fas fa-heart" style="color: var(--accent);"></i></p>
             </div>
@@ -1953,7 +1967,7 @@
         // Mobile Menu Toggle
         const mobileToggle = document.getElementById('mobileToggle');
         const mobileMenu = document.getElementById('mobileMenu');
-        
+
         if (mobileToggle) {
             mobileToggle.addEventListener('click', () => {
                 mobileToggle.classList.toggle('active');
@@ -1977,12 +1991,12 @@
 
         function updateActiveLink() {
             const scrollY = window.scrollY;
-            
+
             sections.forEach(section => {
                 const sectionTop = section.offsetTop - 100;
                 const sectionBottom = sectionTop + section.offsetHeight;
                 const sectionId = section.getAttribute('id');
-                
+
                 if (scrollY >= sectionTop && scrollY < sectionBottom) {
                     navLinks.forEach(link => {
                         link.classList.remove('active');
@@ -2005,7 +2019,7 @@
                 const target = parseInt(counter.getAttribute('data-target'));
                 const count = parseInt(counter.innerText);
                 const increment = target / speed;
-                
+
                 if (count < target) {
                     counter.innerText = Math.ceil(count + increment);
                     setTimeout(animateCounters, 1);
@@ -2033,7 +2047,7 @@
         const filterBtns = document.querySelectorAll('.filter-btn');
         const subcategoryBtns = document.querySelectorAll('.subcategory-btn');
         const projectCards = document.querySelectorAll('.project-card');
-        
+
         let currentFilter = 'all';
         let currentSubcategory = 'all';
 
@@ -2042,24 +2056,24 @@
                 const category = card.getAttribute('data-category');
                 const subcategoriesStr = card.getAttribute('data-subcategory') || '';
                 const subcategories = subcategoriesStr.split(',');
-                
+
                 const categoryMatch = currentFilter === 'all' || category === currentFilter;
                 const subcategoryMatch = currentSubcategory === 'all' || subcategories.includes(currentSubcategory);
-                
+
                 if (categoryMatch && subcategoryMatch) {
                     card.classList.remove('hidden');
                 } else {
                     card.classList.add('hidden');
                 }
             });
-            
+
             updateSubcategoryVisibility();
         }
 
         function updateSubcategoryVisibility() {
             // Get all subcategories that exist in currently filtered projects
             const visibleSubcategories = new Set();
-            
+
             projectCards.forEach(card => {
                 const category = card.getAttribute('data-category');
                 if (currentFilter === 'all' || category === currentFilter) {
@@ -2070,12 +2084,12 @@
                     });
                 }
             });
-            
+
             // Show/hide subcategory buttons
             subcategoryBtns.forEach(btn => {
                 const subcat = btn.getAttribute('data-subcategory');
                 if (subcat === 'all') return;
-                
+
                 if (visibleSubcategories.has(subcat)) {
                     btn.classList.remove('hidden');
                 } else {
@@ -2089,7 +2103,7 @@
                 filterBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
                 currentFilter = btn.getAttribute('data-filter');
-                
+
                 // Reset subcategory to all when changing main category
                 currentSubcategory = 'all';
                 subcategoryBtns.forEach(b => {
@@ -2098,7 +2112,7 @@
                         b.classList.add('active');
                     }
                 });
-                
+
                 filterProjects();
             });
         });
@@ -2125,29 +2139,28 @@
             }
         }
 
-        // EmailJS Form Handling
+        // Contact Form - Send to WhatsApp
         const contactForm = document.getElementById('contactForm');
         if (contactForm) {
             contactForm.addEventListener('submit', function(e) {
                 e.preventDefault();
-                
-                const submitBtn = this.querySelector('button[type="submit"]');
-                const originalText = submitBtn.innerHTML;
-                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-                submitBtn.disabled = true;
-                
-                emailjs.sendForm('service_ckwzs74', 'template_bdve2we', this)
-                    .then(() => {
-                        alert('Thank you! Your message has been sent successfully. I will get back to you within 2-4 hours.');
-                        contactForm.reset();
-                        submitBtn.innerHTML = originalText;
-                        submitBtn.disabled = false;
-                    }, (error) => {
-                        console.error('EmailJS Error:', error);
-                        alert('There was an error sending your message. Please email me directly at ahmadwebman@gmail.com');
-                        submitBtn.innerHTML = originalText;
-                        submitBtn.disabled = false;
-                    });
+
+                const name = document.getElementById('name').value.trim();
+                const projectType = document.getElementById('projectType').value;
+                const message = document.getElementById('message').value.trim();
+
+                // Build WhatsApp message
+                let waMessage = `Hello Ahmad! 👋%0A%0A`;
+                waMessage += `*Name:* ${name}%0A`;
+                if (projectType) {
+                    waMessage += `*Project Type:* ${projectType}%0A`;
+                }
+                waMessage += `*Project Details:*%0A${message}`;
+
+                const whatsappURL = `https://wa.me/2349065293293?text=${waMessage}`;
+                window.open(whatsappURL, '_blank');
+
+                contactForm.reset();
             });
         }
 
